@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "spawn-3-friendly-wolves-around-the-playe-moga2tug",
+  "version": "${version}",
+  "name": "Spawn 3 Friendly Wolves on Bone Crouch",
+  "description": "When a player crouches while holding a bone, three tamed wolves spawn around them. Uses a server tick event and edge detection to avoid repeated spawns while crouching.",
+  "authors": [
+    "Elio"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/spawn-3-friendly-wolves-around-the-playe-moga2tug/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.modforge.spawn3friendlywolvesaroundtheplaye.Spawn3FriendlyWolvesAroundThePlayeMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
